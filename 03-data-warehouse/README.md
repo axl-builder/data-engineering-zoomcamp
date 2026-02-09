@@ -79,6 +79,7 @@
 * [2025 - Notes by Gabi Fonseca](https://github.com/fonsecagabriella/data_engineering/blob/main/03_data_warehouse/00_notes.md)
 * [2025 Gitbook Notes Tinker0425](https://data-engineering-zoomcamp-2025-t.gitbook.io/tinker0425/module-3/introduction-to-module-3)
 * [2025 Notes from Daniel Lachner](https://drive.google.com/file/d/105zjtLFi0sRqqFFgdMSCTzfcLPx2rfv4/view?usp=sharing)
+* [2026 Module 03 Spanish Notes from AXL-builder](https://github.com/axl-builder/data-engineering-zoomcamp-notes/blob/main/03-data-warehouse.md)
 * Add your notes here (above this line)
 
 </details>
