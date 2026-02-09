@@ -654,6 +654,7 @@ See the [2026 cohort folder](../cohorts/2026/02-workflow-orchestration/homework.
 
 Did you take notes? You can share them by creating a PR to this file! 
 
+* [2026 Module 02 Spanish Notes from AXL-builder](https://github.com/axl-builder/data-engineering-zoomcamp-notes/blob/main/02-workflow-orchestation.md)
 * Add your notes above this line
 
 ---
